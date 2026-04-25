@@ -1,18 +1,23 @@
 const tasksContainer = document.querySelector(".tasks");
-let taskName = document.getElementById("task-name").value;
-let dateTask = document.getElementById("date-task").value;
+let taskName = document.getElementById("task-name");
+let dateTask = document.getElementById("date-task");
 let addButton = document.getElementById("add-btn");
 
 let toDoList = [];
 function saveTask() {
-    taskName = document.getElementById("task-name").value;
-    dateTask = document.getElementById("date-task").value;
     let task = {
-        name: taskName,
-        date: dateTask
+        name: document.getElementById("task-name").value,
+        date: document.getElementById("date-task").value
     }
     toDoList.push(task);
+    cleanFields();
     showTasks();
+}
+
+function cleanFields() {
+    taskName.value = "";
+    dateTask.value = "";
+    
 }
 
 addButton.addEventListener("click", saveTask);
