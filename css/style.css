@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    align-items: center;
+    padding-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 14px 40px;
+    cursor: pointer;
+}
+
+.superior-container {
+    display: grid;
+    grid-template-columns: 200px 200px 150px;
+    column-gap: 10px;
+    margin-bottom: 10px;
+}
+
+.superior-container input, p {
+    padding: 10px 40px;
+    
+}
+.superior-container button {
+    background-color: green;
+    color: white
+}
+
+
+li {
+    display: grid;
+    grid-template-columns: 200px 200px 150px;
+    column-gap: 10px;
+}
+
+.tasks {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+
+li button {
+    background-color: red;
+    color: white;
+}
